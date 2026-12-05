@@ -1,0 +1,11 @@
+# Binaries
+/msgpack
+msgpack
+
+# Build output
+*.out
+*.test
+
+# Coverage
+coverage.txt
+coverage.html
